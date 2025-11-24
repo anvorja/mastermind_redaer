@@ -1,5 +1,5 @@
 import { ReactNode } from "react";
-import { SidebarProvider, SidebarTrigger } from "@/components/ui/sidebar";
+import { SidebarProvider, SidebarTrigger } from "@/components/ui/sidebar/sidebar.tsx";
 import { AppSidebar } from "@/components/AppSidebar";
 
 interface MainLayoutProps {

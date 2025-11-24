@@ -11,7 +11,7 @@ import {
   SidebarMenuButton,
   SidebarMenuItem,
   SidebarHeader,
-} from "@/components/ui/sidebar";
+} from "@/components/ui/sidebar/sidebar.tsx";
 
 const menuItems = [
   { title: "Library", url: "/", icon: Library },
